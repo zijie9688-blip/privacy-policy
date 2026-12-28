@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy / 隐私政策 — Car audio-SF6080</title>
+<style>
+  :root {
+    --bg: #faf9f7;
+    --card: #ffffff;
+    --ink: #1a1a2e;
+    --muted: #5b5b6b;
+    --line: #e8e5e0;
+    --accent: #C8553D;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+    line-height: 1.75;
+    font-size: 15px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 22px; margin-bottom: 28px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .brand::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 30px; line-height: 1.3; margin: 14px 0 6px; letter-spacing: -.02em; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .lang-bar { display: flex; gap: 8px; margin-bottom: 24px; }
+  .lang-bar button {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 600;
+  }
+  .lang-bar button.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px 26px; margin-bottom: 16px;
+  }
+  h2 { font-size: 18px; margin: 0 0 12px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+  code { background: #f2f0ec; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+  a { color: var(--accent); }
+  .pill { display: inline-block; background: #f6ece7; color: #a3422d; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+  .hidden { display: none; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 30px; text-align: center; }
+  @media (max-width: 600px) { .wrap { padding: 24px 14px 48px; } h1 { font-size: 24px; } section { padding: 18px; } th { white-space: normal; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">SOFEI</div>
+    <h1>Car audio-SF6080 · Privacy Policy<br><span style="font-size:20px;font-weight:500">Car audio-SF6080 · 隐私政策</span></h1>
+    <div class="sub">Effective / 生效日期：2026-12-28 &nbsp;·&nbsp; Version 1.0 &nbsp;·&nbsp; Package / 包名：<code>com.sofei.sf_6080</code></div>
+  </header>
+
+  <div class="lang-bar">
+    <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ==================== 中文 ==================== -->
+  <div id="lang-zh">
+    <section>
+      <span class="pill">核心说明</span>
+      <h2>一、我们如何对待您的数据</h2>
+      <p>Car audio-SF6080（以下简称「本应用」）是一款用于配置 SF-6080 车载 DSP 音频处理器的本地控制工具。本应用<strong>不设账号、不接入云端服务器、不使用任何第三方分析与广告 SDK，也不会将您的个人数据上传至互联网</strong>。所有调音参数、预设与配对信息仅保存在您的设备本地，或仅在您主动启用相关功能时，在您的本地网络内与您的 SF-6080 设备 / PC 控制台通信。</p>
+    </section>
+
+    <section>
+      <h2>二、我们处理哪些信息、如何使用</h2>
+      <table>
+        <tr><th>信息类别</th><th>用途</th><th>存储 / 传输范围</th></tr>
+        <tr>
+          <td>DSP 调音设置与预设<br>（声道、音量、均衡、分频、延时、降噪门、通道开关等）</td>
+          <td>保存您的调音配置，并在连接设备时同步到 SF-6080 硬件</td>
+          <td>仅存于本机应用本地存储；通过蓝牙 BLE 或本地网络发送到您自己的 DSP 硬件</td>
+        </tr>
+        <tr>
+          <td>应用偏好设置<br>（界面语言、最近连接的设备标识、扬声器位置布局）</td>
+          <td>恢复上次使用状态，提供连续的调音体验</td>
+          <td>仅存于本机应用本地存储</td>
+        </tr>
+        <tr>
+          <td>蓝牙设备标识<br>（BLE 设备 ID / 名称）</td>
+          <td>发现并连接您的 SF-6080 DSP 硬件</td>
+          <td>仅本机使用，不上传</td>
+        </tr>
+        <tr>
+          <td>局域网配对凭据与设备信息<br>（PC 控制台名称、ID、局域网 IP、配对令牌、同步摘要）</td>
+          <td>仅在您主动开启「局域网同步」时，发现并连接同一 Wi-Fi / 局域网内的 PC 控制台，以同步调音配置</td>
+          <td>配对凭据仅存于本机；通信仅在您的本地网络内通过直连完成，不经过开发者服务器</td>
+        </tr>
+        <tr>
+          <td>调试通信日志<br>（蓝牙协议帧记录）</td>
+          <td>仅在您主动打开调试浮层并选择「导出日志」时，生成本地文本文件供您自行分享给技术支持</td>
+          <td>不自动上传；分享行为由您自行决定，文件仅包含设备通信协议帧，不含账号或通讯录信息</td>
+        </tr>
+      </table>
+      <p>我们<strong>不收集</strong>您的姓名、电话号码、电子邮箱、通讯录、照片、精确位置坐标、浏览记录或广告标识符。</p>
+    </section>
+
+    <section>
+      <h2>三、设备权限说明</h2>
+      <table>
+        <tr><th>权限</th><th>用途</th></tr>
+        <tr><td><code>BLUETOOTH_SCAN</code> / <code>BLUETOOTH_CONNECT</code>（Android 12+）<br><code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code>（Android 11 及以下）</td><td>扫描、连接并与 SF-6080 DSP 硬件通信</td></tr>
+        <tr><td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td><td>在 Android 11 及以下系统中，蓝牙扫描需要位置权限。本应用<strong>不获取、不记录、不上传您的地理位置</strong>，仅用于满足系统的蓝牙发现要求</td></tr>
+        <tr><td><code>INTERNET</code> / <code>ACCESS_WIFI_STATE</code> / <code>CHANGE_WIFI_MULTICAST_STATE</code></td><td>仅在您主动启用局域网同步时，用于在本地网络内发现 PC 控制台（UDP 广播发现，端口 49200）并通过本地 HTTP 直连同步配置；不发起任何外网请求</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>四、数据共享与第三方</h2>
+      <p>本应用不向第三方出售、出租或披露个人数据，不集成广告网络、统计平台或崩溃上报服务。仅当您主动使用系统分享功能导出调试日志时，内容会由您自行选择发送给指定对象，此后该文件的处理由接收方负责。</p>
+    </section>
+
+    <section>
+      <h2>五、数据保留与删除</h2>
+      <p>所有数据保存在您的设备本地，没有服务端副本，因此不存在云端留存期限。您可以随时在应用内删除预设或清除配对信息；<strong>卸载本应用将一并删除其全部本地存储数据</strong>。如需要协助，可通过下方联系方式与我们联系。</p>
+    </section>
+
+    <section>
+      <h2>六、儿童隐私</h2>
+      <p>本应用面向车载音频设备用户，不面向 13 岁以下儿童，也不会有意收集儿童的个人信息。</p>
+    </section>
+
+    <section>
+      <h2>七、政策更新</h2>
+      <p>若未来版本新增数据收集或联网功能，我们将先更新本隐私政策并在应用内提示。本页面顶部标注的生效日期即为最近一次修订日期。</p>
+    </section>
+
+    <section>
+      <h2>八、联系我们</h2>
+      <p>开发者：SOFEI<br>联系邮箱：<a href="mailto:zijie9688@gmail.com">zijie9688@gmail.com</a><br>如对本隐私政策或数据处理有任何疑问，请通过上述邮箱联系。</p>
+    </section>
+  </div>
+
+  <!-- ==================== English ==================== -->
+  <div id="lang-en" class="hidden">
+    <section>
+      <span class="pill">Summary</span>
+      <h2>1. How we treat your data</h2>
+      <p>Car audio-SF6080 ("the App") is a local control utility for configuring SF-6080 car audio DSP processors. The App <strong>has no user accounts, no cloud backend, and no third-party analytics or advertising SDKs, and does not upload your personal data to the internet</strong>. All tuning parameters, presets, and pairing credentials are stored locally on your device, or communicated only within your local network with your own SF-6080 hardware and PC console when you explicitly enable those features.</p>
+    </section>
+
+    <section>
+      <h2>2. Information we process and why</h2>
+      <table>
+        <tr><th>Category</th><th>Purpose</th><th>Storage / Transmission</th></tr>
+        <tr>
+          <td>DSP tuning settings and presets<br>(channels, volume, EQ, crossover, delay, noise gate, channel routing, etc.)</td>
+          <td>Save your tuning configuration and apply it to the SF-6080 hardware when connected</td>
+          <td>Local app storage only; sent to your own DSP hardware over Bluetooth BLE or your local network</td>
+        </tr>
+        <tr>
+          <td>App preferences<br>(UI language, last connected device identifier, speaker layout positions)</td>
+          <td>Restore your last session and provide a continuous tuning experience</td>
+          <td>Local app storage only</td>
+        </tr>
+        <tr>
+          <td>Bluetooth device identifier<br>(BLE device ID / name)</td>
+          <td>Discover and connect to your SF-6080 DSP hardware</td>
+          <td>Used on-device only; never uploaded</td>
+        </tr>
+        <tr>
+          <td>LAN pairing credentials and device info<br>(PC console name, ID, local IP, pairing token, sync digest)</td>
+          <td>Used only when you turn on "LAN Sync" to discover and connect to a PC console on the same Wi-Fi / local network and synchronize tuning configurations</td>
+          <td>Credentials stored on-device only; all communication is direct within your local network and never passes through a developer server</td>
+        </tr>
+        <tr>
+          <td>Debug communication logs<br>(Bluetooth protocol frames)</td>
+          <td>Generated only if you manually open the debug overlay and choose "Export Logs", so you can share them with technical support at your discretion</td>
+          <td>Never uploaded automatically; files contain protocol frames only, no account or contact information</td>
+        </tr>
+      </table>
+      <p>We <strong>do not collect</strong> your name, phone number, email address, contacts, photos, precise location coordinates, browsing history, or advertising identifiers.</p>
+    </section>
+
+    <section>
+      <h2>3. Device permissions</h2>
+      <table>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+        <tr><td><code>BLUETOOTH_SCAN</code> / <code>BLUETOOTH_CONNECT</code> (Android 12+)<br><code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> (Android 11 and below)</td><td>Scan for, connect to, and communicate with your SF-6080 DSP hardware</td></tr>
+        <tr><td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td><td>Required by Android 11 and below for Bluetooth scanning. The App <strong>does not obtain, record, or upload your geographic location</strong>; it is used solely to satisfy the system's BLE discovery requirement</td></tr>
+        <tr><td><code>INTERNET</code> / <code>ACCESS_WIFI_STATE</code> / <code>CHANGE_WIFI_MULTICAST_STATE</code></td><td>Used only when you enable LAN Sync, to discover a PC console on your local network (UDP beacon, port 49200) and synchronize configuration over direct local HTTP. No outbound internet requests are made</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Sharing and third parties</h2>
+      <p>The App does not sell, rent, or disclose personal data to third parties, and does not integrate ad networks, analytics platforms, or crash-reporting services. If you choose to export and share a debug log using your system's share menu, the subsequent handling of that file is determined by you and its recipient.</p>
+    </section>
+
+    <section>
+      <h2>5. Data retention and deletion</h2>
+      <p>All data resides solely on your device with no server-side copy, so there is no cloud retention period. You can delete presets or clear pairing information in the App at any time; <strong>uninstalling the App removes all of its local data</strong>. Contact us below if you need assistance.</p>
+    </section>
+
+    <section>
+      <h2>6. Children's privacy</h2>
+      <p>The App is intended for car audio equipment users and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+    </section>
+
+    <section>
+      <h2>7. Changes to this policy</h2>
+      <p>If a future version introduces additional data collection or online features, we will update this policy first and notify you within the App. The effective date at the top of this page reflects the latest revision.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact us</h2>
+      <p>Developer: SOFEI<br>Email: <a href="mailto:zijie9688@gmail.com">zijie9688@gmail.com</a><br>If you have any questions about this policy or our data handling, please reach out via the email above.</p>
+    </section>
+  </div>
+
+  <footer>© 2026 SOFEI · Car audio-SF6080</footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-zh').classList.toggle('hidden', lang !== 'zh');
+    document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  (function () {
+    var nav = (navigator.language || '').toLowerCase();
+    if (nav.indexOf('zh') !== 0) setLang('en');
+  })();
+</script>
+</body>
+</html>
