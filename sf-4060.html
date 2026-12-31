@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SF-4060 隐私政策 / Privacy Policy</title>
+    <style>
+        :root {
+            --bg-color: #0f141c;
+            --card-bg: #18202c;
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #283548;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        h1 {
+            color: #ffffff;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 16px;
+            margin-top: 0;
+        }
+        h2 {
+            color: var(--accent);
+            margin-top: 32px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+        }
+        h3 {
+            color: #cbd5e1;
+        }
+        p, li {
+            color: var(--text-main);
+            font-size: 15px;
+        }
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-switch a {
+            color: var(--accent);
+            text-decoration: none;
+            margin-left: 12px;
+            font-weight: 500;
+        }
+        .highlight-box {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--accent);
+            padding: 14px 18px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 13px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <a href="#zh">中文版</a> | <a href="#en">English Version</a>
+    </div>
+
+    <!-- 中文版 -->
+    <section id="zh">
+        <h1>SF-4060 隐私政策</h1>
+        <p><strong>生效日期：</strong> 2026年10月2日</p>
+        <p><strong>最新更新：</strong> 2026年10月2日</p>
+
+        <div class="highlight-box">
+            <strong>核心承诺：</strong> SF-4060 是一款用于本地硬件控制的音频调音工具。我们尊重并保护所有用户的隐私权。<strong>本应用不收集、不存储、不上传任何个人身份信息或用户数据，亦无任何第三方追踪或广告 SDK。</strong>
+        </div>
+
+        <h2>1. 权限使用说明</h2>
+        <p>为了使应用能够与 SF-4060 DSP 功放硬件进行正常通信，本应用仅申请并使用以下必要权限：</p>
+        <ul>
+            <li><strong>蓝牙权限（BLUETOOTH_SCAN, BLUETOOTH_CONNECT）：</strong> 用于在本地搜索、配对并连接 SF-4060 车载/桌面 DSP 音频硬件，以进行音量、通道均衡（EQ）、延迟及预设音效等参数的下发与读取。本应用已明确声明 <code>neverForLocation</code>，蓝牙扫描绝不用于推断用户的物理地理位置。</li>
+            <li><strong>iOS 蓝牙权限（NSBluetoothAlwaysUsageDescription）：</strong> 仅用于发现并连接用户的 SF-4060 硬件设备以读取和调节音频参数，不用于定位或任何其他用途。</li>
+            <li><strong>定位权限（ACCESS_FINE_LOCATION，仅限 Android 11 及更早版本）：</strong> 在旧版本 Android 操作系统中，系统底层将低功耗蓝牙（BLE）扫描归类在位置服务框架下。本应用仅在向后兼容旧系统时被动依赖该机制触发 BLE 扫描，<strong>本应用绝不获取、记录或上传您的任何真实 GPS/地理位置数据</strong>。</li>
+        </ul>
+
+        <h2>2. 个人信息与数据收集</h2>
+        <p><strong>我们不收集任何个人数据：</strong></p>
+        <ul>
+            <li>本应用无需注册或登录账号，无需提供任何手机号、邮箱、姓名等个人信息。</li>
+            <li>调音参数、界面设置偏好等仅保存在用户本地设备或 DSP 功放硬件芯片中，不会传输到任何云端服务器。</li>
+            <li>本应用不包含任何分析、行为追踪或第三方广告统计 SDK。</li>
+        </ul>
+
+        <h2>3. 数据安全</h2>
+        <p>由于应用的所有功能（音频参数调节、通道路由、均衡器设置）均完全通过本地蓝牙链路与配套硬件直接交互，不存在任何云端数据泄露或被第三方截获的安全风险。</p>
+
+        <h2>4. 儿童隐私</h2>
+        <p>本应用面向广大音频发烧友与车载音响用户，不专门针对 13 岁以下的儿童。同时，由于应用不收集任何个人数据，亦符合儿童在线隐私保护法案（COPPA）的要求。</p>
+
+        <h2>5. 隐私政策的变更</h2>
+        <p>我们可能会适时更新本隐私政策。任何更新都将在此页面发布，并在应用商店的版本更新说明中予以公布。</p>
+
+        <h2>6. 联系我们</h2>
+        <p>如果您对本隐私政策或硬件调音使用有任何疑问，请通过以下方式联系我们：</p>
+        <p><strong>联系邮箱：</strong> support@a200audio.com</p>
+    </section>
+
+    <hr style="border: 0; border-top: 1px dashed var(--border); margin: 50px 0;">
+
+    <!-- English Version -->
+    <section id="en">
+        <h1>SF-4060 Privacy Policy</h1>
+        <p><strong>Effective Date:</strong> October 2, 2026</p>
+        <p><strong>Last Updated:</strong> October 2, 2026</p>
+
+        <div class="highlight-box">
+            <strong>Core Commitment:</strong> SF-4060 is a dedicated audio tuning utility for local DSP hardware control. We respect your privacy. <strong>This application does NOT collect, store, transmit, or share any personal identity data or user tracking information. It contains zero third-party tracking or advertising SDKs.</strong>
+        </div>
+
+        <h2>1. Device Permissions We Request</h2>
+        <p>To enable wireless communication with your SF-4060 DSP amplifier hardware, the app requests the following necessary permissions:</p>
+        <ul>
+            <li><strong>Bluetooth Permissions (BLUETOOTH_SCAN, BLUETOOTH_CONNECT):</strong> Used strictly to scan for, connect to, and exchange tuning parameters (volume, 31-band EQ, delay, routing) with the SF-4060 hardware over Bluetooth Low Energy (BLE). The scan is flagged with <code>neverForLocation</code> and is never used to determine your physical location.</li>
+            <li><strong>iOS Bluetooth Permission (NSBluetoothAlwaysUsageDescription):</strong> Used solely to discover and connect to your SF-4060 hardware device to read and adjust audio parameters. It is not used for location tracking or any other purpose.</li>
+            <li><strong>Location Permission (ACCESS_FINE_LOCATION, Android 11 and below only):</strong> Older Android OS versions require location permission to initiate BLE beacon scans. The app only includes this for backward compatibility on legacy systems; <strong>it does NOT access, track, or record your actual GPS or location coordinates</strong>.</li>
+        </ul>
+
+        <h2>2. Data Collection & Sharing</h2>
+        <p><strong>We collect zero user data:</strong></p>
+        <ul>
+            <li>No account registration or login is required to use this application.</li>
+            <li>All tuning configurations, presets, and EQ settings are saved strictly on your local device or inside the DSP hardware memory.</li>
+            <li>No analytics, telemetry, behavioral tracking, or third-party ads are integrated.</li>
+        </ul>
+
+        <h2>3. Data Security</h2>
+        <p>All interactions take place solely across a direct local Bluetooth connection between your mobile device and the DSP amplifier. No data is ever transmitted to the internet or external servers.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>Our app does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children.</p>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions or suggestions regarding our Privacy Policy, do not hesitate to contact us at:</p>
+        <p><strong>Email:</strong> support@a200audio.com</p>
+    </section>
+
+    <footer>
+        &copy; 2026 SF Audio. All rights reserved.
+    </footer>
+</div>
+
+</body>
+</html>
