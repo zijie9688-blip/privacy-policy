@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support / 技术支持 — Car audio-Dsp.B</title>
+<style>
+  :root {
+    --bg: #faf9f7;
+    --card: #ffffff;
+    --ink: #1a1a2e;
+    --muted: #5b5b6b;
+    --line: #e8e5e0;
+    --accent: #C8553D;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+    line-height: 1.75;
+    font-size: 15px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 22px; margin-bottom: 28px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+  .brand::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  h1 { font-size: 30px; line-height: 1.3; margin: 14px 0 6px; letter-spacing: -.02em; }
+  .sub { color: var(--muted); font-size: 14px; }
+  .lang-bar { display: flex; gap: 8px; margin-bottom: 24px; }
+  .lang-bar button {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted);
+    padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 600;
+  }
+  .lang-bar button.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px 26px; margin-bottom: 16px;
+  }
+  h2 { font-size: 18px; margin: 0 0 12px; letter-spacing: -.01em; }
+  p { margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+  code { background: #f2f0ec; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
+  a { color: var(--accent); }
+  .pill { display: inline-block; background: #f6ece7; color: #a3422d; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+  .hidden { display: none; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 30px; text-align: center; }
+  @media (max-width: 600px) { .wrap { padding: 24px 14px 48px; } h1 { font-size: 24px; } section { padding: 18px; } th { white-space: normal; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">SOFEI</div>
+    <h1>Car audio-Dsp.B · 技术支持<br><span style="font-size:20px;font-weight:500">Car audio-Dsp.B · Support</span></h1>
+    <div class="sub">App 版本：iOS 1.0.25 &nbsp;·&nbsp; 更新日期：2026-12-31 &nbsp;·&nbsp; 开发者：SOFEI（Foshan Nanhai District Suofei Electronics Co.,Ltd.）</div>
+  </header>
+
+  <div class="lang-bar">
+    <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ==================== 中文 ==================== -->
+  <div id="lang-zh">
+    <section>
+      <span class="pill">联系我们</span>
+      <h2>需要帮助？</h2>
+      <p>如果您在使用 Car audio-Dsp.B 时遇到问题，或有功能建议，请发送邮件至 <a href="mailto:zijie9688@gmail.com">zijie9688@gmail.com</a>，我们通常会在 2–3 个工作日内回复。</p>
+      <p>为便于我们尽快定位问题，请在邮件中注明：App 版本（设置页可查看）、手机型号与 iOS 版本、DSP 硬件型号、问题出现的步骤，以及必要的截图。</p>
+    </section>
+
+    <section>
+      <h2>关于 Car audio-Dsp.B</h2>
+      <p>Car audio-Dsp.B 是一款用于配置 SF-6080 车载 DSP 音频处理器的蓝牙调音助手。通过 BLE 直连硬件后，您可以实时调整主音量与超低音量、31 段参量 EQ、分频、延时、通道混音与降噪门，保存并切换 10 组预设，还可以在同一局域网内与 PC 控制台进行「PC 与 APP 方案同步」。</p>
+      <p>App 不设账号、不接入云端服务器，所有调音数据仅保存在您的手机本地。</p>
+    </section>
+
+    <section>
+      <h2>快速上手</h2>
+      <ul>
+        <li>1. 打开手机的蓝牙开关。</li>
+        <li>2. 为 DSP 硬件通电，确认设备处于正常工作状态。</li>
+        <li>3. 打开 Car audio-Dsp.B，第一次使用时请允许 App 访问蓝牙权限。</li>
+        <li>4. 在首页点击蓝牙图标搜索并选择您的 DSP 设备（设备的蓝牙广播名称为 <code>SF-6080</code>）。</li>
+        <li>5. 连接成功后即可开始调音，设置和预设会自动保存在本机。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>常见问题</h2>
+      <p><strong>Q：为什么搜索不到 DSP 设备？</strong><br>
+      A：请依次确认：手机蓝牙已开启；Car audio-Dsp.B 的蓝牙权限已允许（iOS「设置 → Car audio-Dsp.B → 蓝牙」）；DSP 硬件已通电且处于可被发现状态；设备型号为 SF-6080 系列（蓝牙广播名称为 SF-6080）。如仍搜索不到，可以关闭再重新打开手机蓝牙后重试。</p>
+      <p><strong>Q：已连接，但调整参数时声音没有变化？</strong><br>
+      A：请确认 App 顶部显示为已连接状态、输入源选择与实际接线一致；确认修改的参数已写入设备，且对应通道的输出已开启。</p>
+      <p><strong>Q：预设保存在哪里？</strong><br>
+      A：预设保存在手机本地，最多 10 组，可在首页的预设区保存和切换。</p>
+      <p><strong>Q：怎样使用「PC 与 APP 方案同步」？</strong><br>
+      A：请让电脑控制台与手机连接在同一个局域网，并在 App 内按提示开启同步；同步只在本地网络内进行，不经过任何外部服务器。</p>
+      <p><strong>Q：App 需要联网吗？会收集我的数据吗？</strong><br>
+      A：不需要联网（仅在您主动使用 PC 与 APP 方案同步时使用本地网络）。本 App 不收集任何个人数据，详见 <a href="sf-6080.html">隐私政策</a>。</p>
+      <p><strong>Q：如何清除本机的调音数据？</strong><br>
+      A：可在 App 内删除预设，或直接卸载 App，卸载后本机存储的全部数据会被一并删除。</p>
+    </section>
+
+    <section>
+      <h2>隐私</h2>
+      <p>本 App 不收集任何个人数据，所有调音参数与设置仅保存在设备本地。完整说明请查看 <a href="sf-6080.html">隐私政策（Privacy Policy）</a>。</p>
+    </section>
+  </div>
+
+  <!-- ==================== English ==================== -->
+  <div id="lang-en" class="hidden">
+    <section>
+      <span class="pill">Contact us</span>
+      <h2>Need help?</h2>
+      <p>If you have trouble using Car audio-Dsp.B or have suggestions, please email <a href="mailto:zijie9688@gmail.com">zijie9688@gmail.com</a>. We usually reply within 2–3 business days.</p>
+      <p>To help us troubleshoot faster, please include: the App version (shown on the Settings page), your phone model and iOS version, your DSP hardware model, the steps that reproduce the issue, and screenshots if applicable.</p>
+    </section>
+
+    <section>
+      <h2>About Car audio-Dsp.B</h2>
+      <p>Car audio-Dsp.B is a Bluetooth tuning assistant for the SF-6080 car audio DSP processor. Once connected over BLE, you can adjust master and subwoofer volume, the 31-band parametric EQ, crossover, delay, channel mixing and noise gate, save and recall up to 10 presets, and synchronize presets with the PC console over your local network ("PC &amp; APP preset sync").</p>
+      <p>The App has no user accounts and no cloud backend. All tuning data stays on your phone.</p>
+    </section>
+
+    <section>
+      <h2>Getting started</h2>
+      <ul>
+        <li>1. Turn on Bluetooth on your phone.</li>
+        <li>2. Power on the DSP hardware and make sure it is working normally.</li>
+        <li>3. Open Car audio-Dsp.B and allow Bluetooth access when prompted on first launch.</li>
+        <li>4. Tap the Bluetooth icon on the Home page to search for and select your DSP device (it advertises as <code>SF-6080</code>).</li>
+        <li>5. Once connected, start tuning — your settings and presets are saved on this device automatically.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>FAQ</h2>
+      <p><strong>Q: Why can't I find my DSP device?</strong><br>
+      A: Please check: Bluetooth is on; Car audio-Dsp.B has Bluetooth permission (iOS "Settings → Car audio-Dsp.B → Bluetooth"); the DSP is powered on and discoverable; the model is an SF-6080 series device (Bluetooth broadcast name <code>SF-6080</code>). If it still doesn't appear, toggle Bluetooth off and on and try again.</p>
+      <p><strong>Q: Connected, but changing parameters does not change the sound?</strong><br>
+      A: Make sure the App shows as connected, the selected input source matches your wiring, the changed parameters have been written to the device, and the output of the corresponding channel is enabled.</p>
+      <p><strong>Q: Where are presets stored?</strong><br>
+      A: Presets are stored locally on your phone (up to 10). Save and recall them from the preset area on the Home page.</p>
+      <p><strong>Q: How do I use "PC &amp; APP preset sync"?</strong><br>
+      A: Connect the PC console and your phone to the same local network, then enable sync in the App as prompted. Sync happens only within your local network and never goes through any external server.</p>
+      <p><strong>Q: Does the App need internet? Does it collect my data?</strong><br>
+      A: No internet connection is required (the local network is used only when you enable PC &amp; APP preset sync). The App does not collect any personal data. See our <a href="sf-6080.html">Privacy Policy</a>.</p>
+      <p><strong>Q: How do I erase the tuning data on this device?</strong><br>
+      A: Delete presets in the App, or uninstall the App — uninstalling removes all locally stored data.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p>The App does not collect any personal data. All tuning parameters and settings are stored locally on your device. For details, see our <a href="sf-6080.html">Privacy Policy</a>.</p>
+    </section>
+  </div>
+
+  <footer>© 2026 SOFEI · Car audio-Dsp.B</footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-zh').classList.toggle('hidden', lang !== 'zh');
+    document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  (function () {
+    var nav = (navigator.language || '').toLowerCase();
+    if (nav.indexOf('zh') !== 0) setLang('en');
+  })();
+</script>
+</body>
+</html>
